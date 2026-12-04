@@ -53,11 +53,11 @@ NIGHT SKY TEXTURE — distributed here
     Median-filtered to drop the point stars, which the SDK renders itself,
     and sqrt-encoded so 8 bits keep precision in the dim range.
 
-BRAND ASSETS — referenced, not distributed
+BRAND ASSETS — distributed here
 
-    The video board draws an Esri logo fetched at runtime from a public ArcGIS
-    Online item. It is a trademark of Esri and is not licensed by this
-    repository. Point CONFIG.jumbotron.logo somewhere else for your own build.
+    The video board draws the Esri logo in assets/logo_esri_white.webp. It is a
+    trademark of Esri and is not licensed by this repository. Point
+    CONFIG.jumbotron.logo somewhere else for your own build.
 
 RUNTIME SERVICES
 

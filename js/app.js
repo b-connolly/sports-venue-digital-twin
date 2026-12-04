@@ -737,7 +737,7 @@ const CONFIG = {
     // clearance is now the same 1.70 m at both ends, and the worst local bump
     // on the face still passes 0.66 m behind it.
     standoff: 1.7,           // metres along the outward normal
-    logo: "https://www.arcgis.com/sharing/rest/content/items/eae20c3d3d514423b9c91f135fdea468/data"
+    logo: "./assets/logo_esri_white.webp"
   }
 };
 

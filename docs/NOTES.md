@@ -26,7 +26,7 @@ loaded straight from the CDN, served as files.
 index.html          the page
 css/                styles.css
 js/                 the ten modules; app.js is the entry point
-assets/             painted surfaces and the night sky
+assets/             painted surfaces, the night sky and the jumbotron logo
 data/               the two replays, built by tools/
 tools/              generators - textures, tracking extraction
 serve.py            local dev server, no-cache
@@ -1000,7 +1000,8 @@ it when viewed from behind, so it does not hang over the car park.
 It is shown whenever the splat **or** the Reality Mesh is visible; both contain
 the bad board. The two hand-held Pix4D meshes do not cover it.
 
-Swap the mark via `CONFIG.jumbotron.logo` — any CORS-clean image URL works, and
+The transparent Esri mark is stored in `assets/logo_esri_white.webp`. Swap it
+via `CONFIG.jumbotron.logo` — any CORS-clean image URL works, and
 `MeshTexture` also accepts a `<video>` element if you ever want it animated.
 
 ### Tuning
@@ -1120,7 +1121,7 @@ last step of the build, and the renderer never reads them. Positions stay, since
 "WR" is a job rather than a person.
 
 The night sky is NASA/Goddard SVS **Deep Star Maps 2020**, public domain. The
-video board fetches an Esri logo at runtime - a trademark, not licensed by this
+video board uses a locally stored Esri logo - a trademark, not licensed by this
 repository; point `CONFIG.jumbotron.logo` elsewhere for your own build.
 
 The venue is real, but nothing here identifies a club: the painted surfaces are
